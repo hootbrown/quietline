@@ -1,0 +1,4 @@
+combo_id,tables,seats,max_seats
+C1,T4;T10,8,8
+C2,T4;T10;T11,10,11
+C3,T5;T9,10,11

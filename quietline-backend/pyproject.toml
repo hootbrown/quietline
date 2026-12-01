@@ -1,0 +1,18 @@
+[project]
+name = "quietline-backend"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Blake Gilmore", email = "princessdianascat@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "z3-solver>=5.4.1.0",
+]
+
+[project.scripts]
+quietline-backend = "quietline_backend:main"
+
+
+
